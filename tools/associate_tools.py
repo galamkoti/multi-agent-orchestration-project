@@ -74,7 +74,7 @@ def count_available_associates():
 
 if __name__ == "__main__":
 
-    print("Total associates:", len(get_all_associates()))
+    print("Total associates count:", len(get_all_associates()))
 
     print(
         "Available associates:",
