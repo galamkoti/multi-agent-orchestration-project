@@ -1,0 +1,30 @@
+# Multi-agent orchestration
+langchain
+langgraph
+langchain-groq
+
+
+#Backend
+fastapi
+uvicorn[standard]
+slowapi
+requests
+
+#fronend
+streamlit
+
+# Configuration and validation
+pydantic
+pydantic-settings
+python-dotenv
+pytest
+pip
+tenacity
+httpx
+
+# Utilities
+pandas
+
+# Database
+sqlalchemy
+psycopg[binary]

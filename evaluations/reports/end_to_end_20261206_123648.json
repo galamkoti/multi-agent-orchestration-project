@@ -1,0 +1,440 @@
+{
+    "evaluation_name": "RMG End-to-End Evaluation",
+    "timestamp": "2026-12-06T12:36:48.684699",
+    "summary": {
+        "total_tests": 7,
+        "passed": 7,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 100.0,
+        "average_latency_seconds": 0.55
+    },
+    "results": [
+        {
+            "test_id": "E2E-001",
+            "description": "Count associates with Python skills",
+            "user_query": "How many associates have Python skills?",
+            "status": "PASSED",
+            "latency_seconds": 1.407,
+            "passed_checks": 4,
+            "total_checks": 4,
+            "checks": [
+                {
+                    "check": "intent",
+                    "expected": "count_associates",
+                    "actual": "count_associates",
+                    "passed": true
+                },
+                {
+                    "check": "minimum_associate_count",
+                    "expected_minimum": 1,
+                    "actual": 20,
+                    "passed": true
+                },
+                {
+                    "check": "execution_status",
+                    "expected": "Associate count calculated",
+                    "actual": "Associate count calculated",
+                    "passed": true
+                },
+                {
+                    "check": "final_report_generated",
+                    "expected": false,
+                    "actual": false,
+                    "passed": true
+                }
+            ],
+            "allocation_summary": [],
+            "allocated_associate_ids": [],
+            "error": null
+        },
+        {
+            "test_id": "E2E-002",
+            "description": "Match associates to AI Resource Assistant project",
+            "user_query": "Find the best available associates for the AI Resource Assistant project",
+            "status": "PASSED",
+            "latency_seconds": 0.437,
+            "passed_checks": 7,
+            "total_checks": 7,
+            "checks": [
+                {
+                    "check": "intent",
+                    "expected": "project_match",
+                    "actual": "project_match",
+                    "passed": true
+                },
+                {
+                    "check": "project_name",
+                    "expected": "AI Resource Assistant",
+                    "actual": "AI Resource Assistant",
+                    "passed": true
+                },
+                {
+                    "check": "minimum_resources_required",
+                    "expected_minimum": 1,
+                    "actual": 4,
+                    "passed": true
+                },
+                {
+                    "check": "minimum_resources_allocated",
+                    "expected_minimum": 1,
+                    "actual": 4,
+                    "passed": true
+                },
+                {
+                    "check": "staffing_status",
+                    "expected": "Fully Staffed",
+                    "actual": "Fully Staffed",
+                    "passed": true
+                },
+                {
+                    "check": "execution_status",
+                    "expected": "Report generated",
+                    "actual": "Report generated",
+                    "passed": true
+                },
+                {
+                    "check": "final_report_generated",
+                    "expected": true,
+                    "actual": true,
+                    "passed": true
+                }
+            ],
+            "allocation_summary": [
+                {
+                    "skill": "Python",
+                    "resources_required": 2,
+                    "resources_allocated": 2,
+                    "shortfall": 0,
+                    "status": "Fulfilled"
+                },
+                {
+                    "skill": "LangChain",
+                    "resources_required": 1,
+                    "resources_allocated": 1,
+                    "shortfall": 0,
+                    "status": "Fulfilled"
+                },
+                {
+                    "skill": "PostgreSQL",
+                    "resources_required": 1,
+                    "resources_allocated": 1,
+                    "shortfall": 0,
+                    "status": "Fulfilled"
+                }
+            ],
+            "allocated_associate_ids": [
+                61,
+                80,
+                95,
+                31
+            ],
+            "error": null
+        },
+        {
+            "test_id": "E2E-003",
+            "description": "Search for available React associates with at least 5 years of experience",
+            "user_query": "Find available React associates with at least 5 years of experience",
+            "status": "PASSED",
+            "latency_seconds": 0.384,
+            "passed_checks": 4,
+            "total_checks": 4,
+            "checks": [
+                {
+                    "check": "intent",
+                    "expected": "search_associates",
+                    "actual": "search_associates",
+                    "passed": true
+                },
+                {
+                    "check": "minimum_associate_count",
+                    "expected_minimum": 1,
+                    "actual": 7,
+                    "passed": true
+                },
+                {
+                    "check": "execution_status",
+                    "expected": "Report generated",
+                    "actual": "Report generated",
+                    "passed": true
+                },
+                {
+                    "check": "final_report_generated",
+                    "expected": true,
+                    "actual": true,
+                    "passed": true
+                }
+            ],
+            "allocation_summary": [],
+            "allocated_associate_ids": [
+                61,
+                79,
+                18,
+                38,
+                78,
+                68,
+                65
+            ],
+            "error": null
+        },
+        {
+            "test_id": "E2E-004",
+            "description": "Test handling of a project request with no matching database requirements",
+            "user_query": "Find the best available associates for a project requiring 12 Python developers and 1 React developer",
+            "status": "PASSED",
+            "latency_seconds": 0.354,
+            "passed_checks": 4,
+            "total_checks": 4,
+            "checks": [
+                {
+                    "check": "intent",
+                    "expected": "project_match",
+                    "actual": "project_match",
+                    "passed": true
+                },
+                {
+                    "check": "staffing_status",
+                    "expected": "No Requirements Found",
+                    "actual": "No Requirements Found",
+                    "passed": true
+                },
+                {
+                    "check": "execution_status",
+                    "expected": "Report generated",
+                    "actual": "Report generated",
+                    "passed": true
+                },
+                {
+                    "check": "final_report_generated",
+                    "expected": true,
+                    "actual": true,
+                    "passed": true
+                }
+            ],
+            "allocation_summary": [],
+            "allocated_associate_ids": [],
+            "error": null
+        },
+        {
+            "test_id": "E2E-005",
+            "description": "Search for associates with an unlikely skill",
+            "user_query": "Find available associates with the skill Quantum Computing and at least 50 years of experience",
+            "status": "PASSED",
+            "latency_seconds": 0.503,
+            "passed_checks": 4,
+            "total_checks": 4,
+            "checks": [
+                {
+                    "check": "intent",
+                    "expected": "search_associates",
+                    "actual": "search_associates",
+                    "passed": true
+                },
+                {
+                    "check": "maximum_associate_count",
+                    "expected_maximum": 0,
+                    "actual": 0,
+                    "passed": true
+                },
+                {
+                    "check": "execution_status",
+                    "expected": "Report generated",
+                    "actual": "Report generated",
+                    "passed": true
+                },
+                {
+                    "check": "final_report_generated",
+                    "expected": true,
+                    "actual": true,
+                    "passed": true
+                }
+            ],
+            "allocation_summary": [],
+            "allocated_associate_ids": [],
+            "error": null
+        },
+        {
+            "test_id": "E2E-006",
+            "description": "Match multiple skill requirements to a project",
+            "user_query": "Find the best available associates for the AI Resource Assistant project",
+            "status": "PASSED",
+            "latency_seconds": 0.414,
+            "passed_checks": 10,
+            "total_checks": 10,
+            "checks": [
+                {
+                    "check": "intent",
+                    "expected": "project_match",
+                    "actual": "project_match",
+                    "passed": true
+                },
+                {
+                    "check": "minimum_resources_required",
+                    "expected_minimum": 1,
+                    "actual": 4,
+                    "passed": true
+                },
+                {
+                    "check": "minimum_resources_allocated",
+                    "expected_minimum": 1,
+                    "actual": 4,
+                    "passed": true
+                },
+                {
+                    "check": "staffing_status",
+                    "expected": "Fully Staffed",
+                    "actual": "Fully Staffed",
+                    "passed": true
+                },
+                {
+                    "check": "minimum_skill_requirements",
+                    "expected_minimum": 3,
+                    "actual": 3,
+                    "passed": true
+                },
+                {
+                    "check": "skill_allocation_Python",
+                    "expected": 2,
+                    "actual": 2,
+                    "passed": true
+                },
+                {
+                    "check": "skill_allocation_LangChain",
+                    "expected": 1,
+                    "actual": 1,
+                    "passed": true
+                },
+                {
+                    "check": "skill_allocation_PostgreSQL",
+                    "expected": 1,
+                    "actual": 1,
+                    "passed": true
+                },
+                {
+                    "check": "execution_status",
+                    "expected": "Report generated",
+                    "actual": "Report generated",
+                    "passed": true
+                },
+                {
+                    "check": "final_report_generated",
+                    "expected": true,
+                    "actual": true,
+                    "passed": true
+                }
+            ],
+            "allocation_summary": [
+                {
+                    "skill": "Python",
+                    "resources_required": 2,
+                    "resources_allocated": 2,
+                    "shortfall": 0,
+                    "status": "Fulfilled"
+                },
+                {
+                    "skill": "LangChain",
+                    "resources_required": 1,
+                    "resources_allocated": 1,
+                    "shortfall": 0,
+                    "status": "Fulfilled"
+                },
+                {
+                    "skill": "PostgreSQL",
+                    "resources_required": 1,
+                    "resources_allocated": 1,
+                    "shortfall": 0,
+                    "status": "Fulfilled"
+                }
+            ],
+            "allocated_associate_ids": [
+                61,
+                80,
+                95,
+                31
+            ],
+            "error": null
+        },
+        {
+            "test_id": "E2E-007",
+            "description": "Verify that resource allocation does not assign associates more than once",
+            "user_query": "Find the best available associates for the AI Resource Assistant project",
+            "status": "PASSED",
+            "latency_seconds": 0.353,
+            "passed_checks": 6,
+            "total_checks": 6,
+            "checks": [
+                {
+                    "check": "intent",
+                    "expected": "project_match",
+                    "actual": "project_match",
+                    "passed": true
+                },
+                {
+                    "check": "minimum_resources_allocated",
+                    "expected_minimum": 1,
+                    "actual": 4,
+                    "passed": true
+                },
+                {
+                    "check": "staffing_status",
+                    "expected": "Fully Staffed",
+                    "actual": "Fully Staffed",
+                    "passed": true
+                },
+                {
+                    "check": "unique_associate_allocations",
+                    "expected": "Every allocated associate ID is unique",
+                    "actual": [
+                        61,
+                        80,
+                        95,
+                        31
+                    ],
+                    "passed": true
+                },
+                {
+                    "check": "execution_status",
+                    "expected": "Report generated",
+                    "actual": "Report generated",
+                    "passed": true
+                },
+                {
+                    "check": "final_report_generated",
+                    "expected": true,
+                    "actual": true,
+                    "passed": true
+                }
+            ],
+            "allocation_summary": [
+                {
+                    "skill": "Python",
+                    "resources_required": 2,
+                    "resources_allocated": 2,
+                    "shortfall": 0,
+                    "status": "Fulfilled"
+                },
+                {
+                    "skill": "LangChain",
+                    "resources_required": 1,
+                    "resources_allocated": 1,
+                    "shortfall": 0,
+                    "status": "Fulfilled"
+                },
+                {
+                    "skill": "PostgreSQL",
+                    "resources_required": 1,
+                    "resources_allocated": 1,
+                    "shortfall": 0,
+                    "status": "Fulfilled"
+                }
+            ],
+            "allocated_associate_ids": [
+                61,
+                80,
+                95,
+                31
+            ],
+            "error": null
+        }
+    ]
+}

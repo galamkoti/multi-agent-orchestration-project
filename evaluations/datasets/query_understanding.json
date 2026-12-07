@@ -1,0 +1,174 @@
+
+[
+  {
+    "id": "query_001",
+    "input": "How many associates have Python skills?",
+    "expected": {
+      "intent": "count_associates",
+      "skill": "Python",
+      "skills": ["Python"],
+      "skill_match_type": "AND",
+      "minimum_experience": null,
+      "maximum_experience": null,
+      "availability": null,
+      "location": null,
+      "proficiency": null,
+      "result_limit": 10,
+      "project_name": null
+    }
+  },
+  {
+    "id": "query_002",
+    "input": "Find associates who have either Python or React skills",
+    "expected": {
+      "intent": "search_associates",
+      "skill": null,
+      "skills": ["Python", "React"],
+      "skill_match_type": "OR",
+      "minimum_experience": null,
+      "maximum_experience": null,
+      "availability": null,
+      "location": null,
+      "proficiency": null,
+      "result_limit": 10,
+      "project_name": null
+    }
+  },
+  {
+    "id": "query_003",
+    "input": "Find 10 available Python and React developers in Hyderabad with at least 5 years and up to 10 years of experience",
+    "expected": {
+      "intent": "search_associates",
+      "skill": null,
+      "skills": ["Python", "React"],
+      "skill_match_type": "AND",
+      "minimum_experience": 5.0,
+      "maximum_experience": 10.0,
+      "availability": "Available",
+      "location": "Hyderabad",
+      "proficiency": null,
+      "result_limit": 10,
+      "project_name": null
+    }
+  },
+  {
+    "id": "query_004",
+    "input": "Find resources for the AI Resource Assistant project",
+    "expected": {
+      "intent": "project_match",
+      "skill": null,
+      "skills": [],
+      "skill_match_type": "AND",
+      "minimum_experience": null,
+      "maximum_experience": null,
+      "availability": null,
+      "location": null,
+      "proficiency": null,
+      "result_limit": 10,
+      "project_name": "AI Resource Assistant"
+    }
+  },
+
+{
+    "id": "query_005",
+    "input": "Find Python developers",
+    "expected": {
+        "intent": "search_associates",
+        "skill": "Python",
+        "skills": ["Python"],
+        "skill_match_type": "AND",
+        "minimum_experience": null,
+        "maximum_experience": null,
+        "availability": null,
+        "location": null,
+        "proficiency": null,
+        "result_limit": 10,
+        "project_name": null
+    }
+},
+{
+    "id": "query_006",
+    "input": "Find available React developers",
+    "expected": {
+        "intent": "search_associates",
+        "skill": "React",
+        "skills": ["React"],
+        "skill_match_type": "AND",
+        "minimum_experience": null,
+        "maximum_experience": null,
+        "availability": "Available",
+        "location": null,
+        "proficiency": null,
+        "result_limit": 10,
+        "project_name": null
+    }
+},
+{
+    "id": "query_007",
+    "input": "Find associates with Python skills and at least 8 years of experience",
+    "expected": {
+        "intent": "search_associates",
+        "skill": "Python",
+        "skills": ["Python"],
+        "skill_match_type": "AND",
+        "minimum_experience": 8.0,
+        "maximum_experience": null,
+        "availability": null,
+        "location": null,
+        "proficiency": null,
+        "result_limit": 10,
+        "project_name": null
+    }
+},
+{
+    "id": "query_008",
+    "input": "Find Java developers with up to 12 years of experience",
+    "expected": {
+        "intent": "search_associates",
+        "skill": "Java",
+        "skills": ["Java"],
+        "skill_match_type": "AND",
+        "minimum_experience": null,
+        "maximum_experience": 12.0,
+        "availability": null,
+        "location": null,
+        "proficiency": null,
+        "result_limit": 10,
+        "project_name": null
+    }
+},
+{
+    "id": "query_009",
+    "input": "Find Expert-level Java developers",
+    "expected": {
+        "intent": "search_associates",
+        "skill": "Java",
+        "skills": ["Java"],
+        "skill_match_type": "AND",
+        "minimum_experience": null,
+        "maximum_experience": null,
+        "availability": null,
+        "location": null,
+        "proficiency": "Expert",
+        "result_limit": 10,
+        "project_name": null
+    }
+},
+{
+    "id": "query_010",
+    "input": "Find 5 associates in Mumbai",
+    "expected": {
+        "intent": "search_associates",
+        "skill": null,
+        "skills": [],
+        "skill_match_type": "AND",
+        "minimum_experience": null,
+        "maximum_experience": null,
+        "availability": null,
+        "location": "Mumbai",
+        "proficiency": null,
+        "result_limit": 5,
+        "project_name": null
+    }
+}
+]

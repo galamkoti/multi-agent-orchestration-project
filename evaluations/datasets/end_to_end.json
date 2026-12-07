@@ -1,0 +1,98 @@
+
+{
+  "evaluation_name": "RMG End-to-End Evaluation",
+  "test_cases": [
+    {
+      "test_id": "E2E-001",
+      "description": "Count associates with Python skills",
+      "user_query": "How many associates have Python skills?",
+      "expected": {
+        "intent": "count_associates",
+        "minimum_associate_count": 1,
+        "execution_status": "Associate count calculated",
+        "final_report_expected": false
+      }
+    },
+    {
+      "test_id": "E2E-002",
+      "description": "Match associates to AI Resource Assistant project",
+      "user_query": "Find the best available associates for the AI Resource Assistant project",
+      "expected": {
+        "intent": "project_match",
+        "project_name": "AI Resource Assistant",
+        "minimum_resources_required": 1,
+        "staffing_status": "Fully Staffed",
+        "minimum_resources_allocated": 1,
+        "execution_status": "Report generated",
+        "final_report_expected": true
+      }
+    },
+    {
+      "test_id": "E2E-003",
+      "description": "Search for available React associates with at least 5 years of experience",
+      "user_query": "Find available React associates with at least 5 years of experience",
+      "expected": {
+        "intent": "search_associates",
+        "minimum_associate_count": 1,
+        "execution_status": "Report generated",
+        "final_report_expected": true
+      }
+    },
+
+{
+  "test_id": "E2E-004",
+  "description": "Test handling of a project request with no matching database requirements",
+  "user_query": "Find the best available associates for a project requiring 12 Python developers and 1 React developer",
+  "expected": {
+    "intent": "project_match",
+    "staffing_status": "No Requirements Found",
+    "execution_status": "Report generated",
+    "final_report_expected": true
+  }
+}
+,
+    {
+      "test_id": "E2E-005",
+      "description": "Search for associates with an unlikely skill",
+      "user_query": "Find available associates with the skill Quantum Computing and at least 50 years of experience",
+      "expected": {
+        "intent": "search_associates",
+        "maximum_associate_count": 0,
+        "execution_status": "Report generated",
+        "final_report_expected": true
+      }
+    },
+    {
+      "test_id": "E2E-006",
+      "description": "Match multiple skill requirements to a project",
+      "user_query": "Find the best available associates for the AI Resource Assistant project",
+      "expected": {
+        "intent": "project_match",
+        "minimum_resources_required": 1,
+        "minimum_resources_allocated": 1,
+        "staffing_status": "Fully Staffed",
+        "execution_status": "Report generated",
+        "final_report_expected": true,
+        "minimum_skill_requirements": 3,
+        "expected_skill_allocations": {
+            "Python": 2,
+            "LangChain": 1,
+            "PostgreSQL": 1
+        }
+      }
+    },
+    {
+      "test_id": "E2E-007",
+      "description": "Verify that resource allocation does not assign associates more than once",
+      "user_query": "Find the best available associates for the AI Resource Assistant project",
+      "expected": {
+        "intent": "project_match",
+        "minimum_resources_allocated": 1,
+        "staffing_status": "Fully Staffed",
+        "execution_status": "Report generated",
+        "final_report_expected": true,
+        "check_unique_allocations": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+    "agent": "query_understanding_agent",
+    "timestamp": "2026-12-05T11:41:01.923676",
+    "summary": {
+        "total_tests": 4,
+        "passed_tests": 4,
+        "failed_tests": 0,
+        "error_tests": 0,
+        "pass_rate": 100.0,
+        "field_accuracy": 100.0,
+        "average_latency_seconds": 0.483
+    },
+    "results": [
+        {
+            "test_id": "query_001",
+            "status": "PASSED",
+            "exact_match": true,
+            "execution_time_seconds": 0.863,
+            "field_results": {
+                "intent": {
+                    "expected": "count_associates",
+                    "actual": "count_associates",
+                    "passed": true
+                },
+                "skill": {
+                    "expected": "Python",
+                    "actual": "Python",
+                    "passed": true
+                },
+                "skills": {
+                    "expected": [
+                        "Python"
+                    ],
+                    "actual": [
+                        "Python"
+                    ],
+                    "passed": true
+                },
+                "skill_match_type": {
+                    "expected": "AND",
+                    "actual": "AND",
+                    "passed": true
+                },
+                "minimum_experience": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                },
+                "maximum_experience": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                },
+                "availability": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                },
+                "location": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                },
+                "proficiency": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                },
+                "result_limit": {
+                    "expected": 10,
+                    "actual": 10,
+                    "passed": true
+                },
+                "project_name": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                }
+            }
+        },
+        {
+            "test_id": "query_002",
+            "status": "PASSED",
+            "exact_match": true,
+            "execution_time_seconds": 0.361,
+            "field_results": {
+                "intent": {
+                    "expected": "search_associates",
+                    "actual": "search_associates",
+                    "passed": true
+                },
+                "skill": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                },
+                "skills": {
+                    "expected": [
+                        "Python",
+                        "React"
+                    ],
+                    "actual": [
+                        "Python",
+                        "React"
+                    ],
+                    "passed": true
+                },
+                "skill_match_type": {
+                    "expected": "OR",
+                    "actual": "OR",
+                    "passed": true
+                },
+                "minimum_experience": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                },
+                "maximum_experience": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                },
+                "availability": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                },
+                "location": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                },
+                "proficiency": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                },
+                "result_limit": {
+                    "expected": 10,
+                    "actual": 10,
+                    "passed": true
+                },
+                "project_name": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                }
+            }
+        },
+        {
+            "test_id": "query_003",
+            "status": "PASSED",
+            "exact_match": true,
+            "execution_time_seconds": 0.369,
+            "field_results": {
+                "intent": {
+                    "expected": "search_associates",
+                    "actual": "search_associates",
+                    "passed": true
+                },
+                "skill": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                },
+                "skills": {
+                    "expected": [
+                        "Python",
+                        "React"
+                    ],
+                    "actual": [
+                        "Python",
+                        "React"
+                    ],
+                    "passed": true
+                },
+                "skill_match_type": {
+                    "expected": "AND",
+                    "actual": "AND",
+                    "passed": true
+                },
+                "minimum_experience": {
+                    "expected": 5.0,
+                    "actual": 5.0,
+                    "passed": true
+                },
+                "maximum_experience": {
+                    "expected": 10.0,
+                    "actual": 10.0,
+                    "passed": true
+                },
+                "availability": {
+                    "expected": "Available",
+                    "actual": "Available",
+                    "passed": true
+                },
+                "location": {
+                    "expected": "Hyderabad",
+                    "actual": "Hyderabad",
+                    "passed": true
+                },
+                "proficiency": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                },
+                "result_limit": {
+                    "expected": 10,
+                    "actual": 10,
+                    "passed": true
+                },
+                "project_name": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                }
+            }
+        },
+        {
+            "test_id": "query_004",
+            "status": "PASSED",
+            "exact_match": true,
+            "execution_time_seconds": 0.341,
+            "field_results": {
+                "intent": {
+                    "expected": "project_match",
+                    "actual": "project_match",
+                    "passed": true
+                },
+                "skill": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                },
+                "skills": {
+                    "expected": [],
+                    "actual": [],
+                    "passed": true
+                },
+                "skill_match_type": {
+                    "expected": "AND",
+                    "actual": "AND",
+                    "passed": true
+                },
+                "minimum_experience": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                },
+                "maximum_experience": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                },
+                "availability": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                },
+                "location": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                },
+                "proficiency": {
+                    "expected": null,
+                    "actual": null,
+                    "passed": true
+                },
+                "result_limit": {
+                    "expected": 10,
+                    "actual": 10,
+                    "passed": true
+                },
+                "project_name": {
+                    "expected": "AI Resource Assistant",
+                    "actual": "AI Resource Assistant",
+                    "passed": true
+                }
+            }
+        }
+    ]
+}

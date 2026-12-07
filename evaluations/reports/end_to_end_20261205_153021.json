@@ -1,0 +1,104 @@
+{
+    "evaluation_name": "RMG End-to-End Evaluation",
+    "timestamp": "2026-12-05T15:30:21.223088",
+    "summary": {
+        "total_tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "errors": 0,
+        "pass_rate": 100.0,
+        "average_latency_seconds": 0.537
+    },
+    "results": [
+        {
+            "test_id": "E2E-001",
+            "description": "Count associates with Python skills",
+            "user_query": "How many associates have Python skills?",
+            "status": "PASSED",
+            "latency_seconds": 0.661,
+            "passed_checks": 4,
+            "total_checks": 4,
+            "checks": [
+                {
+                    "check": "intent",
+                    "expected": "count_associates",
+                    "actual": "count_associates",
+                    "passed": true
+                },
+                {
+                    "check": "associate_count",
+                    "expected_minimum": 1,
+                    "actual": 20,
+                    "passed": true
+                },
+                {
+                    "check": "execution_status",
+                    "expected": "Associate count calculated",
+                    "actual": "Associate count calculated",
+                    "passed": true
+                },
+                {
+                    "check": "final_report_generated",
+                    "expected": false,
+                    "actual": false,
+                    "passed": true
+                }
+            ],
+            "error": null
+        },
+        {
+            "test_id": "E2E-002",
+            "description": "Match associates to AI Resource Assistant project",
+            "user_query": "Find the best available associates for the AI Resource Assistant project",
+            "status": "PASSED",
+            "latency_seconds": 0.413,
+            "passed_checks": 7,
+            "total_checks": 7,
+            "checks": [
+                {
+                    "check": "intent",
+                    "expected": "project_match",
+                    "actual": "project_match",
+                    "passed": true
+                },
+                {
+                    "check": "project_name",
+                    "expected": "AI Resource Assistant",
+                    "actual": "AI Resource Assistant",
+                    "passed": true
+                },
+                {
+                    "check": "minimum_resources_required",
+                    "expected_minimum": 1,
+                    "actual": 4,
+                    "passed": true
+                },
+                {
+                    "check": "minimum_resources_allocated",
+                    "expected_minimum": 1,
+                    "actual": 4,
+                    "passed": true
+                },
+                {
+                    "check": "staffing_status",
+                    "expected": "Fully Staffed",
+                    "actual": "Fully Staffed",
+                    "passed": true
+                },
+                {
+                    "check": "execution_status",
+                    "expected": "Report generated",
+                    "actual": "Report generated",
+                    "passed": true
+                },
+                {
+                    "check": "final_report_generated",
+                    "expected": true,
+                    "actual": true,
+                    "passed": true
+                }
+            ],
+            "error": null
+        }
+    ]
+}
